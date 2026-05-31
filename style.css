@@ -1,7 +1,7 @@
 /* Variables de color */
 :root {
     --color-primary: #2D8F6F;      /* Verde minimalista */
-    --color-secondary: #4A9B7F;    /* Verde más claro */
+    --color-secondary: #2D8F6F;    /* Verde más claro */
     --color-gray-dark: #333333;    /* Gris oscuro */
     --color-gray-light: #F5F5F5;   /* Gris claro */
     --color-white: #FFFFFF;
